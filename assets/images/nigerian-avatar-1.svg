@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="60" fill="#1C2536"/>
+  <circle cx="60" cy="46" r="21" fill="#8D5524"/>
+  <!-- Hair & beard -->
+  <path d="M39 42C39 29 48 22 60 22C72 22 81 29 81 42C77 35 69 32 60 32C51 32 43 35 39 42Z" fill="#141414"/>
+  <path d="M44 52C46 61 52 66 60 66C68 66 74 61 76 52C73 57 67 60 60 60C53 60 47 57 44 52Z" fill="#141414"/>
+  <!-- Eyes & smile -->
+  <circle cx="53" cy="45" r="2.2" fill="#141414"/>
+  <circle cx="67" cy="45" r="2.2" fill="#141414"/>
+  <path d="M54 54C56 56.5 64 56.5 66 54" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Suit & Nigerian patterned collar accent -->
+  <path d="M22 120C24 91 39 76 60 76C81 76 96 91 98 120H22Z" fill="#0F172A"/>
+  <path d="M48 76L60 104L72 76H48Z" fill="#E22222"/>
+  <path d="M55 76L60 96L65 76H55Z" fill="#F59E0B"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="60" fill="#2A1E17"/>
+  <!-- Headwrap / Gele inspired executive styling -->
+  <path d="M34 44C34 26 45 16 60 16C75 16 86 26 86 44C82 34 72 29 60 29C48 29 38 34 34 44Z" fill="#E22222"/>
+  <circle cx="60" cy="49" r="20" fill="#7B4B27"/>
+  <!-- Eyes & warm smile -->
+  <circle cx="53" cy="47" r="2.2" fill="#141414"/>
+  <circle cx="67" cy="47" r="2.2" fill="#141414"/>
+  <path d="M54 56C56.5 58.8 63.5 58.8 66 56" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Gold earrings -->
+  <circle cx="39" cy="52" r="2.5" fill="#F59E0B"/>
+  <circle cx="81" cy="52" r="2.5" fill="#F59E0B"/>
+  <!-- Executive blazer -->
+  <path d="M24 120C26 92 40 77 60 77C80 77 94 92 96 120H24Z" fill="#1E293B"/>
+  <path d="M49 77L60 102L71 77H49Z" fill="#F8FAFC"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg width="1504" height="752" viewBox="0 0 1504 752" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#D5D0CA"/>
+    </pattern>
+    <pattern id="activeLandDots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.3" fill="#B8B1A9"/>
+    </pattern>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E22222" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E22222" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1504" height="752" rx="24" fill="#F5F4F2"/>
+  <rect x="24" y="24" width="1456" height="704" rx="18" fill="url(#dotGrid)" opacity="0.65"/>
+  <path d="M140 160 C180 95, 290 75, 430 95 C560 110, 680 85, 830 95 C990 105, 1180 85, 1340 130 C1410 155, 1430 250, 1410 360 C1390 470, 1370 575, 1310 645 C1240 705, 1100 680, 960 665 C840 650, 740 695, 620 675 C490 655, 380 610, 260 595 C170 580, 120 510, 115 410 C110 310, 110 215, 140 160 Z" fill="#EAE6E1" stroke="#D0C9C0" stroke-width="2"/>
+  <path d="M140 160 C180 95, 290 75, 430 95 C560 110, 680 85, 830 95 C990 105, 1180 85, 1340 130 C1410 155, 1430 250, 1410 360 C1390 470, 1370 575, 1310 645 C1240 705, 1100 680, 960 665 C840 650, 740 695, 620 675 C490 655, 380 610, 260 595 C170 580, 120 510, 115 410 C110 310, 110 215, 140 160 Z" fill="url(#activeLandDots)"/>
+  <path d="M180 180 C340 240, 520 310, 740 390 C840 430, 920 530, 960 665" stroke="#DBD5CE" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M1390 350 C1210 370, 1020 380, 780 405" stroke="#DBD5CE" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <g stroke="#E22222" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.65">
+    <path d="M436 496 L346 215 L240 130"/>
+    <path d="M346 215 L662 175 L992 383"/>
+    <path d="M436 496 L962 488 L1158 413 L1293 526"/>
+    <path d="M992 383 L962 488"/>
+    <path d="M992 383 L1158 413"/>
+    <path d="M662 175 L1293 353 L1158 413"/>
+    <path d="M1293 353 L1293 526"/>
+  </g>
+  <circle cx="240" cy="130" r="42" fill="url(#hubGlow)"/>
+  <circle cx="240" cy="130" r="8" fill="#E22222" opacity="0.25"/>
+  <circle cx="346" cy="215" r="46" fill="url(#hubGlow)"/>
+  <circle cx="346" cy="215" r="9" fill="#E22222" opacity="0.25"/>
+  <circle cx="436" cy="496" r="58" fill="url(#hubGlow)"/>
+  <circle cx="436" cy="496" r="12" fill="#E22222" opacity="0.3"/>
+  <circle cx="662" cy="175" r="52" fill="url(#hubGlow)"/>
+  <circle cx="662" cy="175" r="10" fill="#E22222" opacity="0.25"/>
+  <circle cx="992" cy="383" r="54" fill="url(#hubGlow)"/>
+  <circle cx="992" cy="383" r="10" fill="#E22222" opacity="0.28"/>
+  <circle cx="962" cy="488" r="48" fill="url(#hubGlow)"/>
+  <circle cx="962" cy="488" r="9" fill="#E22222" opacity="0.25"/>
+  <circle cx="1158" cy="413" r="44" fill="url(#hubGlow)"/>
+  <circle cx="1158" cy="413" r="8" fill="#E22222" opacity="0.25"/>
+  <circle cx="1293" cy="353" r="42" fill="url(#hubGlow)"/>
+  <circle cx="1293" cy="353" r="8" fill="#E22222" opacity="0.25"/>
+  <circle cx="1293" cy="526" r="54" fill="url(#hubGlow)"/>
+  <circle cx="1293" cy="526" r="11" fill="#E22222" opacity="0.28"/>
+  <rect x="48" y="644" width="350" height="60" rx="12" fill="#FFFFFF" stroke="#E5E1DD"/>
+  <circle cx="76" cy="674" r="6" fill="#E22222"/>
+  <text x="94" y="670" fill="#0E0E0E" font-family="Arial, sans-serif" font-weight="700" font-size="14">36 States + FCT and 4 Deep Sea Ports</text>
+  <text x="94" y="688" fill="#4D4B48" font-family="Arial, sans-serif" font-weight="400" font-size="12">Primary Trunk A1-A4 Haulage and Port Corridors</text>
+</svg>
